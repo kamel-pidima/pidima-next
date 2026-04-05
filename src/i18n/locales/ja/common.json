@@ -1,0 +1,67 @@
+{
+  "nav": {
+    "dashboard": "ダッシュボード",
+    "projects": "プロジェクト",
+    "requirements": "要件",
+    "testcases": "テストケース",
+    "analytics": "分析",
+    "impactAnalysis": "影響分析",
+    "traceability": "トレーサビリティ",
+    "architecture": "アーキテクチャ",
+    "reports": "レポート",
+    "jobs": "ジョブ",
+    "accounts": "アカウント",
+    "organizations": "組織",
+    "admin": "管理",
+    "profile": "プロフィール"
+  },
+  "actions": {
+    "save": "保存",
+    "cancel": "キャンセル",
+    "delete": "削除",
+    "edit": "編集",
+    "create": "作成",
+    "export": "エクスポート",
+    "import": "インポート",
+    "search": "検索",
+    "filter": "フィルター",
+    "reset": "リセット",
+    "retry": "再試行",
+    "close": "閉じる",
+    "confirm": "確認",
+    "back": "戻る",
+    "next": "次へ",
+    "previous": "前へ",
+    "loading": "読み込み中...",
+    "refresh": "更新"
+  },
+  "pagination": {
+    "showing": "{total}件中{from}–{to}件を表示",
+    "rowsPerPage": "1ページあたりの行数",
+    "goToPage": "ページへ移動"
+  },
+  "table": {
+    "emptyState": "レコードが見つかりません",
+    "loading": "データを読み込み中...",
+    "error": "データの読み込みに失敗しました"
+  },
+  "popup": {
+    "success": "成功",
+    "error": "エラー",
+    "info": "情報",
+    "confirm": "操作の確認",
+    "deleteConfirm": "このアイテムを削除してもよろしいですか？この操作は元に戻せません。"
+  },
+  "errors": {
+    "generic": "問題が発生しました。もう一度お試しください。",
+    "network": "ネットワークエラーです。接続を確認してください。",
+    "notFound": "要求されたリソースが見つかりませんでした。",
+    "unauthorized": "この操作を実行する権限がありません。"
+  },
+  "theme": {
+    "light": "ライト",
+    "dark": "ダーク",
+    "system": "システム"
+  },
+  "language": "言語"
+}

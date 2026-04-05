@@ -1,0 +1,23 @@
+{
+  "title": "Dashboard",
+  "kpis": {
+    "totalRequirements": "Total Requirements",
+    "totalTestcases": "Total Test Cases",
+    "coverage": "Coverage",
+    "coverageRate": "Coverage Rate"
+  },
+  "charts": {
+    "coverageByDomain": "Coverage by Domain",
+    "coverageByPriority": "Coverage by Priority",
+    "statusDistribution": "Status Distribution"
+  },
+  "recentActivity": {
+    "title": "Recent Activity",
+    "date": "Date",
+    "user": "User",
+    "project": "Project",
+    "action": "Action",
+    "empty": "No recent activity",
+    "page": "Page {current} of {total}"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "projects": "Projects",
+    "requirements": "Requirements",
+    "testcases": "Test Cases",
+    "analytics": "Analytics",
+    "impactAnalysis": "Impact Analysis",
+    "traceability": "Traceability",
+    "architecture": "Architecture",
+    "reports": "Reports",
+    "jobs": "Jobs",
+    "accounts": "Accounts",
+    "organizations": "Organizations",
+    "admin": "Admin",
+    "profile": "Profile"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "export": "Export",
+    "import": "Import",
+    "search": "Search",
+    "filter": "Filter",
+    "reset": "Reset",
+    "retry": "Try Again",
+    "close": "Close",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "loading": "Loading...",
+    "refresh": "Refresh"
+  },
+  "pagination": {
+    "showing": "Showing {from}–{to} of {total}",
+    "rowsPerPage": "Rows per page",
+    "goToPage": "Go to page"
+  },
+  "table": {
+    "emptyState": "No records found",
+    "loading": "Loading data...",
+    "error": "Failed to load data"
+  },
+  "popup": {
+    "success": "Success",
+    "error": "Error",
+    "info": "Information",
+    "confirm": "Confirm Action",
+    "deleteConfirm": "Are you sure you want to delete this item? This action cannot be undone."
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "network": "Network error. Please check your connection.",
+    "notFound": "The requested resource was not found.",
+    "unauthorized": "You are not authorized to perform this action."
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": "Language"
+}

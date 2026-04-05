@@ -1,0 +1,67 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "projects": "Projekte",
+    "requirements": "Anforderungen",
+    "testcases": "Testfälle",
+    "analytics": "Analysen",
+    "impactAnalysis": "Auswirkungsanalyse",
+    "traceability": "Rückverfolgbarkeit",
+    "architecture": "Architektur",
+    "reports": "Berichte",
+    "jobs": "Aufgaben",
+    "accounts": "Konten",
+    "organizations": "Organisationen",
+    "admin": "Administration",
+    "profile": "Profil"
+  },
+  "actions": {
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "create": "Erstellen",
+    "export": "Exportieren",
+    "import": "Importieren",
+    "search": "Suchen",
+    "filter": "Filtern",
+    "reset": "Zurücksetzen",
+    "retry": "Erneut versuchen",
+    "close": "Schließen",
+    "confirm": "Bestätigen",
+    "back": "Zurück",
+    "next": "Weiter",
+    "previous": "Zurück",
+    "loading": "Wird geladen...",
+    "refresh": "Aktualisieren"
+  },
+  "pagination": {
+    "showing": "{from}–{to} von {total} anzeigen",
+    "rowsPerPage": "Zeilen pro Seite",
+    "goToPage": "Zur Seite gehen"
+  },
+  "table": {
+    "emptyState": "Keine Einträge gefunden",
+    "loading": "Daten werden geladen...",
+    "error": "Daten konnten nicht geladen werden"
+  },
+  "popup": {
+    "success": "Erfolg",
+    "error": "Fehler",
+    "info": "Information",
+    "confirm": "Aktion bestätigen",
+    "deleteConfirm": "Möchten Sie diesen Eintrag wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden."
+  },
+  "errors": {
+    "generic": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+    "network": "Netzwerkfehler. Bitte überprüfen Sie Ihre Verbindung.",
+    "notFound": "Die angeforderte Ressource wurde nicht gefunden.",
+    "unauthorized": "Sie sind nicht berechtigt, diese Aktion durchzuführen."
+  },
+  "theme": {
+    "light": "Hell",
+    "dark": "Dunkel",
+    "system": "System"
+  },
+  "language": "Sprache"
+}

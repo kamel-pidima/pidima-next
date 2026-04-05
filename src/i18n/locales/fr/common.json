@@ -1,0 +1,67 @@
+{
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "projects": "Projets",
+    "requirements": "Exigences",
+    "testcases": "Cas de test",
+    "analytics": "Analytique",
+    "impactAnalysis": "Analyse d'impact",
+    "traceability": "Traçabilité",
+    "architecture": "Architecture",
+    "reports": "Rapports",
+    "jobs": "Tâches",
+    "accounts": "Comptes",
+    "organizations": "Organisations",
+    "admin": "Administration",
+    "profile": "Profil"
+  },
+  "actions": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "create": "Créer",
+    "export": "Exporter",
+    "import": "Importer",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "reset": "Réinitialiser",
+    "retry": "Réessayer",
+    "close": "Fermer",
+    "confirm": "Confirmer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "loading": "Chargement...",
+    "refresh": "Actualiser"
+  },
+  "pagination": {
+    "showing": "Affichage de {from}–{to} sur {total}",
+    "rowsPerPage": "Lignes par page",
+    "goToPage": "Aller à la page"
+  },
+  "table": {
+    "emptyState": "Aucun enregistrement trouvé",
+    "loading": "Chargement des données...",
+    "error": "Échec du chargement des données"
+  },
+  "popup": {
+    "success": "Succès",
+    "error": "Erreur",
+    "info": "Information",
+    "confirm": "Confirmer l'action",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cet élément ? Cette action est irréversible."
+  },
+  "errors": {
+    "generic": "Une erreur s'est produite. Veuillez réessayer.",
+    "network": "Erreur réseau. Veuillez vérifier votre connexion.",
+    "notFound": "La ressource demandée est introuvable.",
+    "unauthorized": "Vous n'êtes pas autorisé à effectuer cette action."
+  },
+  "theme": {
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Système"
+  },
+  "language": "Langue"
+}

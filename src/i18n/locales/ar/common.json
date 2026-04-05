@@ -1,0 +1,68 @@
+{
+  "_meta": { "direction": "rtl" },
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "projects": "المشاريع",
+    "requirements": "المتطلبات",
+    "testcases": "حالات الاختبار",
+    "analytics": "التحليلات",
+    "impactAnalysis": "تحليل التأثير",
+    "traceability": "قابلية التتبع",
+    "architecture": "الهندسة المعمارية",
+    "reports": "التقارير",
+    "jobs": "المهام",
+    "accounts": "الحسابات",
+    "organizations": "المنظمات",
+    "admin": "الإدارة",
+    "profile": "الملف الشخصي"
+  },
+  "actions": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "create": "إنشاء",
+    "export": "تصدير",
+    "import": "استيراد",
+    "search": "بحث",
+    "filter": "تصفية",
+    "reset": "إعادة تعيين",
+    "retry": "حاول مجدداً",
+    "close": "إغلاق",
+    "confirm": "تأكيد",
+    "back": "رجوع",
+    "next": "التالي",
+    "previous": "السابق",
+    "loading": "جارٍ التحميل...",
+    "refresh": "تحديث"
+  },
+  "pagination": {
+    "showing": "عرض {from}–{to} من {total}",
+    "rowsPerPage": "صفوف في الصفحة",
+    "goToPage": "انتقل إلى الصفحة"
+  },
+  "table": {
+    "emptyState": "لا توجد سجلات",
+    "loading": "جارٍ تحميل البيانات...",
+    "error": "فشل تحميل البيانات"
+  },
+  "popup": {
+    "success": "نجاح",
+    "error": "خطأ",
+    "info": "معلومات",
+    "confirm": "تأكيد الإجراء",
+    "deleteConfirm": "هل أنت متأكد من حذف هذا العنصر؟ لا يمكن التراجع عن هذا الإجراء."
+  },
+  "errors": {
+    "generic": "حدث خطأ ما. يرجى المحاولة مرة أخرى.",
+    "network": "خطأ في الشبكة. يرجى التحقق من اتصالك.",
+    "notFound": "المورد المطلوب غير موجود.",
+    "unauthorized": "غير مصرح لك بتنفيذ هذا الإجراء."
+  },
+  "theme": {
+    "light": "فاتح",
+    "dark": "داكن",
+    "system": "النظام"
+  },
+  "language": "اللغة"
+}

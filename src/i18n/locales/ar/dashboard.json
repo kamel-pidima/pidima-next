@@ -1,0 +1,23 @@
+{
+  "title": "لوحة التحكم",
+  "kpis": {
+    "totalRequirements": "إجمالي المتطلبات",
+    "totalTestcases": "إجمالي حالات الاختبار",
+    "coverage": "التغطية",
+    "coverageRate": "معدل التغطية"
+  },
+  "charts": {
+    "coverageByDomain": "التغطية حسب المجال",
+    "coverageByPriority": "التغطية حسب الأولوية",
+    "statusDistribution": "توزيع الحالة"
+  },
+  "recentActivity": {
+    "title": "النشاط الأخير",
+    "date": "التاريخ",
+    "user": "المستخدم",
+    "project": "المشروع",
+    "action": "الإجراء",
+    "empty": "لا يوجد نشاط حديث",
+    "page": "الصفحة {current} من {total}"
+  }
+}
